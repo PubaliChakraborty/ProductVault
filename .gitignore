@@ -31,3 +31,5 @@ Thumbs.db
 
 # Vite
 client/dist/
+
+*.tsbuildinfo
